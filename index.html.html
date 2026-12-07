@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="css/bootstrap.rtl.css">
+
+    <style>
+        .nav-link:focus {
+            background-color:#d0a4f7;
+            border-radius: 5px;
+        }
+
+        .carousel {
+            margin: 5px;
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        .carousel-item img {
+            width: 100%;
+            height: 320px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .carousel-control-prev,
+        .carousel-control-next {
+            width: 45px;
+            height: 45px;
+            background-color: #123456;
+            border-radius: 50%;
+            top: 50%;
+            transform: translateY(-50%);
+            opacity: 0.9;
+        }
+
+        .carousel-control-prev { right: 15px; left: auto; }
+        .carousel-control-next { left: 15px; right: auto; }
+
+        .carousel-indicators button {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+        }
+        .section-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 10px 5px;
+    
+}
+
+.section-title::before,
+.section-title::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+
+}
+
+.header1{
+
+    direction: ltr;
+}
+
+    </style>
+</head>
+<body>
+<img src="موبانیل.gif" width="100%" height="50px">
+<header class="header1">
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid bg-light">
+            <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarNav"
+                    aria-controls="navbarNav"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <img class="img" src="mobanil.png" style="width: 450px px; height: 85px;" alt="لوگو">
+
+            <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                <ul class="navbar-nav">
+                    <section id="products">
+                        <li class="nav-item"><a class="nav-link active text-#50083" href="#">تماس با ما</a></li>
+                    </section>
+                    <li class="nav-item"><a class="nav-link text-#50083" href="#">تخفیف‌ها</a></li>
+                    <li class="nav-item"><a class="nav-link text-#50083" href="m.html">محصولات</a></li>
+                    <li class="nav-item"><a class="nav-link text-#50083" href="#">صفحه اصلی</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<a href="#prouducts">
+    
+    <div id="carouselExampleIndicators"
+     class="carousel slide"
+     data-bs-ride="carousel"
+     data-bs-touch="true"
+     data-bs-interval="3000">
+    
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleIndicators"
+                    data-bs-slide-to="0" class="active" aria-current="true"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators"
+                    data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators"
+                    data-bs-slide-to="2"></button>
+        </div>
+    
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="a1.png" class="d-block w-100" alt="">
+            </div>
+            <div class="carousel-item">
+                <img src="img2.jpg" class="d-block w-100" alt="">
+            </div>
+            <div class="carousel-item">
+                <img src="img3.jpg" class="d-block w-100" alt="">
+            </div>
+        </div>
+    
+        <button class="carousel-control-prev" type="button"
+                data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+    
+        <button class="carousel-control-next" type="button"
+                data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+</a>
+    <div class="section-title text-center">
+        <button class="rounded-pill  text-white fw-bold py-1 px-5 fs-5" style="background-color: #d0a4f7;">
+            پیشنهاد های ویژه
+        </button>
+    </div>
+    
+  
+<div class="row g-3 mx-0 px-3">
+
+    <div class="col-md-4">
+        <div class="border border-danger rounded-3 shadow-sm p-2 d-flex flex-row-reverse align-items-center bg-danger-subtle w-100"
+             style="height: 150px;">
+
+            <img src="smartphone.png" class="rounded"
+                 style="width: 49%; height: 140px; object-fit: contain;">
+
+            <div class="text-end w-100">
+                <h5 class="text-danger fw-bold">گوشی موبایل</h5>
+                <p class="fw-bold">قیمت: <span class="text-danger">۱۵ میلیون تومان</span></p>
+                <button class="btn btn-danger fw-bold">خرید محصول</button>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="border border-success rounded-3 shadow-sm p-2 d-flex flex-row-reverse align-items-center bg-success-subtle w-100"
+             style="height: 150px;">
+
+            <img src="laptop.png" class="rounded"
+                 style="width: 60%; height: 145px; object-fit: contain;">
+
+            <div class="text-end w-100">
+                <h5 class="text-success fw-bold">لپ‌تاپ</h5>
+                <p class="fw-bold">قیمت: <span class="text-danger">۲۵ میلیون تومان</span></p>
+                <button class="btn btn-success fw-bold">خرید محصول</button>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="border border-primary rounded-3 shadow-sm p-2 d-flex flex-row-reverse align-items-center bg-info-subtle w-100"
+             style="height: 150px;">
+
+            <img src="headphones.png" class="rounded"
+                 style="width: 45%; height: 120px; object-fit: contain;">
+
+            <div class="text-end w-100">
+                <h5 class="text-primary fw-bold">هدفون بی‌سیم</h5>
+                <p class="fw-bold">قیمت: <span class="text-danger">۲ میلیون تومان</span></p>
+                <button class="btn btn-primary fw-bold">خرید محصول</button>
+            </div>
+
+        </div>
+    </div>
+
+</div>
+
+<div class="section-title text-center">
+    <button class="rounded-pill text-white fw-bold py-1 px-5 fs-5" style="background-color: #d0a4f7;">
+        پرسش های متداول
+    </button>
+</div>
+<div class="accordion" id="accordionFlushExample">
+
+   
+    <div class="accordion-item mb-1 border rounded-3 overflow-hidden">
+        <h2 class="accordion-header">
+            <button class="accordion-button collapsed bg-primary-subtle text-dark fw-bold text-end py-2"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#flush-collapseOne"
+                    aria-expanded="false"
+                    aria-controls="flush-collapseOne">
+                روش ارسال کالا چگونه است؟
+            </button>
+        </h2>
+    
+        <div id="flush-collapseOne" class="accordion-collapse collapse"
+             data-bs-parent="#accordionFlushExample">
+            <div class="accordion-body bg-primary-subtle text-dark"
+                 style="direction: rtl; text-align: right;">
+                سفارش‌های شما پس از ثبت و تأیید، بسته‌بندی شده و به آدرس ثبت‌شده ارسال می‌شوند.
+            </div>
+        </div>
+    </div>
+    
+    
+    <div class="accordion-item mb-1 border rounded-3 overflow-hidden">
+        <h2 class="accordion-header">
+            <button class="accordion-button collapsed text-dark fw-bold text-end py-2" style="background-color: #d0a4f7;"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#flush-collapseTwo"
+                    aria-expanded="false"
+                    aria-controls="flush-collapseTwo">
+                چگونه سفارش خود را پیگیری کنیم؟
+            </button>
+        </h2>
+    
+        <div id="flush-collapseTwo" class="accordion-collapse collapse"
+             data-bs-parent="#accordionFlushExample">
+            <div class="accordion-body bg-primary-subtle text-dark"
+                 style="direction: rtl; text-align: right;">
+                برای پیگیری سفارش می‌توانید از طریق کد رهگیری سفارش خود اقدام کنید.
+            </div>
+        </div>
+    </div>
+    
+    
+    <div class="accordion-item mb-1 border rounded-3 overflow-hidden">
+        <h2 class="accordion-header">
+            <button class="accordion-button collapsed bg-primary-subtle text-dark fw-bold text-end py-2"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#flush-collapseThree"
+                    aria-expanded="false"
+                    aria-controls="flush-collapseThree">
+                آیا امکان تعویض کالا وجود دارد؟
+            </button>
+        </h2>
+    
+        <div id="flush-collapseThree" class="accordion-collapse collapse"
+             data-bs-parent="#accordionFlushExample">
+            <div class="accordion-body bg-primary-subtle text-dark"
+                 style="direction: rtl; text-align: right;">
+                بله، در صورت رعایت شرایط تعویض کالا می‌توانید درخواست خود را ثبت کنید.
+            </div>
+        </div>
+    </div>
+
+ <div class="justify-content-start text-start">
+<footer class="rounded-3 text-white mt-2" dir="rtl"
+style="background-color: #142d53;">
+<div class="row g-0 p-3 ">
+
+
+<div class="col-md-4 text-start p-3">
+
+    <h5 class="fw-bold mb-4">
+       
+        درباره فروشگاه
+    </h5>
+
+    <p class="small mb-2">
+        موبانیل فروشگاه اینترنتی معتبر لوازم دیجیتال
+        <br>
+        با بهترین کیفیت و قیمت مناسب است.
+    </p>
+
+    <div class="d-flex justify-content-start gap-2">
+
+        
+            <img src="logo.png" style="width: 50%;height: 40%;">
+
+    </div>
+</div>
+
+
+
+<div class="col-md-4 text-start p-3 border-start border-end"
+     style="border-color: #8a9bb5 !important;">
+
+    <h5 class="fw-bold mb-3">
+        <i class="bi bi-telephone-fill"></i>
+        تماس با ما
+    </h5>
+
+    <p class="mb-2">
+      913 4633 319
+    </p>
+
+    <p class="mb-2">
+        mobanil.ir
+    </p>
+
+</div>
+
+
+
+<div class="col-md-4 text-start p-3">
+
+    <h5 class="fw-bold mb-3">
+        دسترسی سریع
+    </h5>
+
+    <div class="d-flex flex-wrap justify-content-start gap-3">
+
+        <a href="#" class="text-white text-decoration-none small">
+            صفحه اصلی
+        </a>
+
+        <span>|</span>
+
+        <a href="#" class="text-white text-decoration-none small">
+            محصولات
+        </a>
+
+        <span>|</span>
+
+        <a href="#" class="text-white text-decoration-none small">
+            تخفیف‌ها
+        </a>
+
+        <a href="#" class="text-white text-decoration-none small">
+            سوالات متداول
+        </a>
+
+        <span>|</span>
+
+        <a href="#" class="text-white text-decoration-none small">
+            درباره ما
+        </a>
+
+        <span>|</span>
+
+        <a href="#" class="text-white text-decoration-none small">
+            تماس با ما
+        </a>
+
+    </div>
+
+</div>
+
+</div>
+
+
+<div class="d-flex justify-content-between align-items-center p-2 border-top"
+ style="background-color: #102443; border-color: #304766 !important;">
+
+<a href="#top" class="text-white text-decoration-none small">
+    بازگشت به بالا
+    <i class="bi bi-arrow-up"></i>
+</a>
+
+<small>
+    © تمامی حقوق مادی و معنوی این فروشگاه محفوظ است.
+</small>
+
+</div>
+
+</footer>
+</div>
+
+<script src="js/bootstrap.bundle.js"></script>
+</body>
+</html>
